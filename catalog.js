@@ -61,5 +61,9 @@ export const ITEMS=[
 {"slug": "bloom-herbarium-export", "tag": "bloom-herbarium-export", "title": "Herbarium Export", "description": "Exports actual local record JSON or formula-safe CSV with a Blob download."},
 {"slug": "bloom-stem-reorder", "tag": "bloom-stem-reorder", "title": "Stem Reorder", "description": "Real reorder of specimen names with buttons or drag, using actual submitted order."},
 {"slug": "bloom-branch-swap", "tag": "bloom-branch-swap", "title": "Branch Swap", "description": "Two specimen branches trade their actual positions and reverse exactly."},
-{"slug": "bloom-pot-allocation", "tag": "bloom-pot-allocation", "title": "Pot Allocation", "description": "Move real seed units between two pots without changing the conserved total."}
+{"slug": "bloom-pot-allocation", "tag": "bloom-pot-allocation", "title": "Pot Allocation", "description": "Move real seed units between two pots without changing the conserved total."},
+{"slug": "bloom-seed-capacity", "tag": "bloom-seed-capacity", "title": "Seed Capacity", "description": "Native seed tray cells enforce a real six-unit capacity with reversible placement."},
+{"slug": "bloom-new-label", "tag": "bloom-new-label", "title": "New Label", "description": "Draft label changes only become the submitted label when applied."},
+{"slug": "bloom-uproot-confirm", "tag": "bloom-uproot-confirm", "title": "Uproot Confirm", "description": "Explicit reversible confirmation removes a local specimen only after review."},
+{"slug": "bloom-root-restore", "tag": "bloom-root-restore", "title": "Root Restore", "description": "Restore individual archived local records and undo the last restoration."}
 ];

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-23 of 71 planned controls. This number describes the source catalog, not release status.
+27 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -33,6 +33,10 @@
 | 21 | [Leaf Anchor](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-anchor) | A leaf travels to one of nine real anchor positions. |
 | 22 | [Moss Selection](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-moss-selection) | Distinct moss plots grow with independent actual checkbox selections. |
 | 23 | [Orchid Choice](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-orchid-choice) | An original orchid changes petal color with genuine native variety selection. |
+| 24 | [Pollen Color](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pollen-color) | Original magnified pollen grains reflect the exact native hex color value. |
+| 25 | [Petal Opacity](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-opacity) | Original petals reveal a real checkerboard at the exact selected opacity. |
+| 26 | [Stem Height](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-height) | A stem scales to the actual selected local centimeter value. |
+| 27 | [Canopy Spread](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-canopy-spread) | An original leaf canopy expands to the actual chosen horizontal percentage. |
 
 ## Use in any website
 

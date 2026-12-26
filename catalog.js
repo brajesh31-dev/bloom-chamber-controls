@@ -53,5 +53,9 @@ export const ITEMS=[
 {"slug": "bloom-root-text-count", "tag": "bloom-root-text-count", "title": "Root Text Count", "description": "Counts actual Unicode code points and whitespace-delimited words in editable text."},
 {"slug": "bloom-seed-name", "tag": "bloom-seed-name", "title": "Seed Name", "description": "Edits and validates a nonblank native form label with a real packet preview."},
 {"slug": "bloom-herbarium-tag", "tag": "bloom-herbarium-tag", "title": "Herbarium Tag", "description": "Adds or removes normalized unique tags with actual submitted JSON."},
-{"slug": "bloom-local-file-petal", "tag": "bloom-local-file-petal", "title": "Local File Petal", "description": "Select or clear a real local file with its name, byte size and native File form value."}
+{"slug": "bloom-local-file-petal", "tag": "bloom-local-file-petal", "title": "Local File Petal", "description": "Select or clear a real local file with its name, byte size and native File form value."},
+{"slug": "bloom-leaf-image-intake", "tag": "bloom-leaf-image-intake", "title": "Leaf Image Intake", "description": "Decode and preview a bounded local raster file without uploading it."},
+{"slug": "bloom-garden-text-import", "tag": "bloom-garden-text-import", "title": "Garden Text Import", "description": "Read an actual local UTF-8 text file into editable form state."},
+{"slug": "bloom-seed-json-check", "tag": "bloom-seed-json-check", "title": "Seed JSON Check", "description": "Validate a real local JSON array with unique seed names and positive integral quantities."},
+{"slug": "bloom-plot-csv-check", "tag": "bloom-plot-csv-check", "title": "Plot CSV Check", "description": "Parse quoted local CSV and validate unique plot records with quantities."}
 ];

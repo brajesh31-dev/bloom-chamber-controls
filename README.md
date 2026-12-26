@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-19 of 71 planned controls. This number describes the source catalog, not release status.
+23 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -29,6 +29,10 @@
 | 17 | [Pod Counter](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pod-counter) | Real bounded seed count fills individual wells inside a botanical pod. |
 | 18 | [Fern Segments](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-fern-segments) | Native segmented orientation rotates an original fern left, center or right. |
 | 19 | [Water Drop Slider](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-water-drop-slider) | Actual numeric volume preference controls the filled droplet, not a sensor. |
+| 20 | [Sunflower Compass](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-sunflower-compass) | Sunflower pointer rotates to actual cardinal directions with native radio selection. |
+| 21 | [Leaf Anchor](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-anchor) | A leaf travels to one of nine real anchor positions. |
+| 22 | [Moss Selection](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-moss-selection) | Distinct moss plots grow with independent actual checkbox selections. |
+| 23 | [Orchid Choice](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-orchid-choice) | An original orchid changes petal color with genuine native variety selection. |
 
 ## Use in any website
 

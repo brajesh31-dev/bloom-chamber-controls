@@ -28,7 +28,11 @@
     "./bloom-sap-progress": "./controls/bloom-sap-progress.js",
     "./bloom-pod-counter": "./controls/bloom-pod-counter.js",
     "./bloom-fern-segments": "./controls/bloom-fern-segments.js",
-    "./bloom-water-drop-slider": "./controls/bloom-water-drop-slider.js"
+    "./bloom-water-drop-slider": "./controls/bloom-water-drop-slider.js",
+    "./bloom-sunflower-compass": "./controls/bloom-sunflower-compass.js",
+    "./bloom-leaf-anchor": "./controls/bloom-leaf-anchor.js",
+    "./bloom-moss-selection": "./controls/bloom-moss-selection.js",
+    "./bloom-orchid-choice": "./controls/bloom-orchid-choice.js"
   },
   "files": [
     "controls",

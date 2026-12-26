@@ -21,7 +21,10 @@
     "./bloom-leaf-split-range": "./controls/bloom-leaf-split-range.js",
     "./bloom-bud-reveal": "./controls/bloom-bud-reveal.js",
     "./bloom-folded-leaf-disclosure": "./controls/bloom-folded-leaf-disclosure.js",
-    "./bloom-seed-bookmark": "./controls/bloom-seed-bookmark.js"
+    "./bloom-seed-bookmark": "./controls/bloom-seed-bookmark.js",
+    "./bloom-stamen-confirm": "./controls/bloom-stamen-confirm.js",
+    "./bloom-thistle-cancel": "./controls/bloom-thistle-cancel.js",
+    "./bloom-branch-undo": "./controls/bloom-branch-undo.js"
   },
   "files": [
     "controls",

@@ -8,3 +8,8 @@ Use each custom element inside a form with a name attribute. Its native internal
 - Tendril Switch, Seed Bookmark, Stamen Confirm: local boolean states. Petal Radio: daisy/poppy/aster native selection. Mosscap Rating: integer 1–5.
 - Vine Stepper: bounded integer 0–7. Pollen Hold: real 800ms uninterrupted hold count. Leaf Split Range: JSON lower/upper bounds, never cross.
 - Bud Reveal and Folded Leaf Disclosure: actual slotted disclosure, boolean open state; Escape closes and restores focus. Thistle Cancel: pending/canceled. Branch Undo: exact stage ID seed/shoot/leaf.
+
+- Sap Progress: supplied integer 0–100; no invented progress. Pod Counter: occupied seed count. Fern Segments: native segment choice. Water Drop Slider: volume preference percent. Sunflower Compass: cardinal orientation and degree getter.
+- Leaf Anchor: grid position and coordinates. Moss Selection: JSON independent selection. Orchid Choice: variety ID. Pollen Color: native color hex. Petal Opacity: percent.
+- Stem Height and Root Depth: selected centimeters; Canopy Spread: horizontal percent. Vine Angle: signed degrees. Leaf Contrast: JSON foreground and background hex; ratio getter. Flower Focus: near/far native focal plane.
+- Dew Point Input: JSON temperature °C and humidity percent; approximate dewPoint getter (Magnus formula, not measurement). Seed Quantity: integer 0–24, direct edit or bounded step. Stem Gap: integer 0–46 CSS px. Leaf Alignment: left/center/right; optional slotted label.

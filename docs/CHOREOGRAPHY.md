@@ -18,3 +18,5 @@ Watering drops represent the selected day interval, and the next date is compute
 Root strands extend as real words are added; exact counts are always shown. The seed stamp turns when the nonblank label becomes valid. Tag chips reflect actual normalized input and disappear on removal. The petals part around the selected local file, and close on clear.
 
 A local decoded image replaces the leaf placeholder only after successful decode; clear restores the placeholder and revokes the URL. The notebook shows actual imported text. A seed quality seal marks real valid JSON; the soil beds fill with valid CSV plot rows, and invalid data does not produce fabricated records.
+
+Herbarium export lifts the sheet only when the actual local Blob download is requested. Stem rows move in the real ordering, the two branch specimens slide past each other when swapped, and pot seed slots change on the actual conserved integer allocation.

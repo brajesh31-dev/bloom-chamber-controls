@@ -68,3 +68,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Garden Text Import | `npm install @brajesh31-dev/bloom-garden-text-import` | `<bloom-garden-text-import>` |
 | Seed JSON Check | `npm install @brajesh31-dev/bloom-seed-json-check` | `<bloom-seed-json-check>` |
 | Plot CSV Check | `npm install @brajesh31-dev/bloom-plot-csv-check` | `<bloom-plot-csv-check>` |
+| Herbarium Export | `npm install @brajesh31-dev/bloom-herbarium-export` | `<bloom-herbarium-export>` |
+| Stem Reorder | `npm install @brajesh31-dev/bloom-stem-reorder` | `<bloom-stem-reorder>` |
+| Branch Swap | `npm install @brajesh31-dev/bloom-branch-swap` | `<bloom-branch-swap>` |
+| Pot Allocation | `npm install @brajesh31-dev/bloom-pot-allocation` | `<bloom-pot-allocation>` |

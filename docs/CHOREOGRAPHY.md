@@ -14,3 +14,5 @@ The pagination petal hinges to mark the real page while the specimen cards chang
 The germination shoot extends with actual time elapsed, preserves its progress while paused and retracts on restart. Stopwatch flower hand follows elapsed seconds. Daylength ring represents chosen light vs dark hours, while flower scale responds to the fraction. A native date input updates the actual packet inscription, including leap days.
 
 Watering drops represent the selected day interval, and the next date is computed rather than simulated. Select growth stages to expose actual anatomy in order, including reversal to seed. Leaf Compare clips a fresh illustration over its dried counterpart at the exact chosen split. The caption label displays the real edited text, not pre-rendered copy.
+
+Root strands extend as real words are added; exact counts are always shown. The seed stamp turns when the nonblank label becomes valid. Tag chips reflect actual normalized input and disappear on removal. The petals part around the selected local file, and close on clear.

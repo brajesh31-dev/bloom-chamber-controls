@@ -12,7 +12,10 @@
   "exports": {
     "./bloom-clover-toggle": "./controls/bloom-clover-toggle.js",
     "./bloom-iris-aperture": "./controls/bloom-iris-aperture.js",
-    "./bloom-seed-sprout-check": "./controls/bloom-seed-sprout-check.js"
+    "./bloom-seed-sprout-check": "./controls/bloom-seed-sprout-check.js",
+    "./bloom-tendril-switch": "./controls/bloom-tendril-switch.js",
+    "./bloom-petal-radio": "./controls/bloom-petal-radio.js",
+    "./bloom-mosscap-rating": "./controls/bloom-mosscap-rating.js"
   },
   "files": [
     "controls",

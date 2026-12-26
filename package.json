@@ -18,7 +18,10 @@
     "./bloom-mosscap-rating": "./controls/bloom-mosscap-rating.js",
     "./bloom-vine-stepper": "./controls/bloom-vine-stepper.js",
     "./bloom-pollen-hold": "./controls/bloom-pollen-hold.js",
-    "./bloom-leaf-split-range": "./controls/bloom-leaf-split-range.js"
+    "./bloom-leaf-split-range": "./controls/bloom-leaf-split-range.js",
+    "./bloom-bud-reveal": "./controls/bloom-bud-reveal.js",
+    "./bloom-folded-leaf-disclosure": "./controls/bloom-folded-leaf-disclosure.js",
+    "./bloom-seed-bookmark": "./controls/bloom-seed-bookmark.js"
   },
   "files": [
     "controls",

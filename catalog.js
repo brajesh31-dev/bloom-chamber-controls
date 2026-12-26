@@ -34,5 +34,9 @@ export const ITEMS=[
 {"slug": "bloom-dew-point-input", "tag": "bloom-dew-point-input", "title": "Dew Point Input", "description": "Real temperature and humidity fields calculate approximate dew point; a leaf droplet responds to the input."},
 {"slug": "bloom-seed-quantity", "tag": "bloom-seed-quantity", "title": "Seed Quantity", "description": "An editable bounded quantity fills individual seed tray cells."},
 {"slug": "bloom-stem-gap", "tag": "bloom-stem-gap", "title": "Stem Gap", "description": "Controls the actual CSS pixel gap between three botanical specimens."},
-{"slug": "bloom-leaf-alignment", "tag": "bloom-leaf-alignment", "title": "Leaf Alignment", "description": "Native radio options set actual alignment of a slotted herbarium label."}
+{"slug": "bloom-leaf-alignment", "tag": "bloom-leaf-alignment", "title": "Leaf Alignment", "description": "Native radio options set actual alignment of a slotted herbarium label."},
+{"slug": "bloom-branch-tabs", "tag": "bloom-branch-tabs", "title": "Branch Tabs", "description": "Accessible tabs swap real slotted panels while the branch marker moves."},
+{"slug": "bloom-vine-breadcrumb", "tag": "bloom-vine-breadcrumb", "title": "Vine Breadcrumb", "description": "Navigate a local specimen ancestry path; the vine retracts and grows with actual depth."},
+{"slug": "bloom-bud-menu", "tag": "bloom-bud-menu", "title": "Bud Menu", "description": "A folding bud discloses real selectable local actions, with Escape to close."},
+{"slug": "bloom-seed-search", "tag": "bloom-seed-search", "title": "Seed Search", "description": "Filters an actual supplied list of seed names, with visible match counts."}
 ];

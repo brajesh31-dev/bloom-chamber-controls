@@ -55,7 +55,11 @@
     "./bloom-germination-timer": "./controls/bloom-germination-timer.js",
     "./bloom-stopwatch": "./controls/bloom-stopwatch.js",
     "./bloom-daylength-dial": "./controls/bloom-daylength-dial.js",
-    "./bloom-sowing-date": "./controls/bloom-sowing-date.js"
+    "./bloom-sowing-date": "./controls/bloom-sowing-date.js",
+    "./bloom-watering-interval": "./controls/bloom-watering-interval.js",
+    "./bloom-growth-stage": "./controls/bloom-growth-stage.js",
+    "./bloom-leaf-compare": "./controls/bloom-leaf-compare.js",
+    "./bloom-caption": "./controls/bloom-caption.js"
   },
   "files": [
     "controls",

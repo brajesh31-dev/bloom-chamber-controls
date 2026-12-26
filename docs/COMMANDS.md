@@ -16,3 +16,6 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Tendril Switch | `npm install @brajesh31-dev/bloom-tendril-switch` | `<bloom-tendril-switch>` |
 | Petal Radio | `npm install @brajesh31-dev/bloom-petal-radio` | `<bloom-petal-radio>` |
 | Mosscap Rating | `npm install @brajesh31-dev/bloom-mosscap-rating` | `<bloom-mosscap-rating>` |
+| Vine Stepper | `npm install @brajesh31-dev/bloom-vine-stepper` | `<bloom-vine-stepper>` |
+| Pollen Hold | `npm install @brajesh31-dev/bloom-pollen-hold` | `<bloom-pollen-hold>` |
+| Leaf Split Range | `npm install @brajesh31-dev/bloom-leaf-split-range` | `<bloom-leaf-split-range>` |

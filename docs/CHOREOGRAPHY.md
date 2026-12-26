@@ -22,3 +22,5 @@ A local decoded image replaces the leaf placeholder only after successful decode
 Herbarium export lifts the sheet only when the actual local Blob download is requested. Stem rows move in the real ordering, the two branch specimens slide past each other when swapped, and pot seed slots change on the actual conserved integer allocation.
 
 Seed capacity shows individually occupied seeds and prevents overflow. A plot label lifts and becomes dashed while its real draft is unsaved, and settles only on Apply or Discard. Uproot confirmation moves the specimen above the soil on explicit removal, then restores its exact state. Root restoration marks each actual record and reverses the latest restored record.
+
+Commit and discard work on independent record drafts; unsaved records remain visibly dashed. Sorting renders actual stable records. Checklist markers and progress follow verified prerequisites, including retraction. Review produces a local specimen snapshot, cleared by edits. The last control opens its flower in two distinct review and confirmation stages; undo or edits return to the closed draft, and no submission is sent over the network.

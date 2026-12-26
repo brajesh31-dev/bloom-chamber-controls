@@ -38,5 +38,8 @@ export const ITEMS=[
 {"slug": "bloom-branch-tabs", "tag": "bloom-branch-tabs", "title": "Branch Tabs", "description": "Accessible tabs swap real slotted panels while the branch marker moves."},
 {"slug": "bloom-vine-breadcrumb", "tag": "bloom-vine-breadcrumb", "title": "Vine Breadcrumb", "description": "Navigate a local specimen ancestry path; the vine retracts and grows with actual depth."},
 {"slug": "bloom-bud-menu", "tag": "bloom-bud-menu", "title": "Bud Menu", "description": "A folding bud discloses real selectable local actions, with Escape to close."},
-{"slug": "bloom-seed-search", "tag": "bloom-seed-search", "title": "Seed Search", "description": "Filters an actual supplied list of seed names, with visible match counts."}
+{"slug": "bloom-seed-search", "tag": "bloom-seed-search", "title": "Seed Search", "description": "Filters an actual supplied list of seed names, with visible match counts."},
+{"slug": "bloom-petal-page", "tag": "bloom-petal-page", "title": "Petal Page", "description": "Bounded pagination changes the displayed records and the active petal."},
+{"slug": "bloom-root-return", "tag": "bloom-root-return", "title": "Root Return", "description": "Returns a real contained scroll region to its top, with its current offset."},
+{"slug": "bloom-leaf-filter", "tag": "bloom-leaf-filter", "title": "Leaf Filter", "description": "Filters actual specimen records by native category selection."}
 ];

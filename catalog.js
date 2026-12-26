@@ -30,5 +30,9 @@ export const ITEMS=[
 {"slug": "bloom-root-depth", "tag": "bloom-root-depth", "title": "Root Depth", "description": "Original branching roots extend to the actual selected local centimeter value."},
 {"slug": "bloom-vine-angle", "tag": "bloom-vine-angle", "title": "Vine Angle", "description": "A vine hinges in both directions according to a real signed native angle."},
 {"slug": "bloom-leaf-contrast", "tag": "bloom-leaf-contrast", "title": "Leaf Contrast", "description": "Actual selected foreground and background colors compute WCAG relative luminance contrast."},
-{"slug": "bloom-flower-focus", "tag": "bloom-flower-focus", "title": "Flower Focus", "description": "A real native focal-plane choice controls blur across individual original flowers."}
+{"slug": "bloom-flower-focus", "tag": "bloom-flower-focus", "title": "Flower Focus", "description": "A real native focal-plane choice controls blur across individual original flowers."},
+{"slug": "bloom-dew-point-input", "tag": "bloom-dew-point-input", "title": "Dew Point Input", "description": "Real temperature and humidity fields calculate approximate dew point; a leaf droplet responds to the input."},
+{"slug": "bloom-seed-quantity", "tag": "bloom-seed-quantity", "title": "Seed Quantity", "description": "An editable bounded quantity fills individual seed tray cells."},
+{"slug": "bloom-stem-gap", "tag": "bloom-stem-gap", "title": "Stem Gap", "description": "Controls the actual CSS pixel gap between three botanical specimens."},
+{"slug": "bloom-leaf-alignment", "tag": "bloom-leaf-alignment", "title": "Leaf Alignment", "description": "Native radio options set actual alignment of a slotted herbarium label."}
 ];

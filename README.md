@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-58 of 71 planned controls. This number describes the source catalog, not release status.
+62 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -68,6 +68,10 @@
 | 56 | [Garden Text Import](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-garden-text-import) | Read an actual local UTF-8 text file into editable form state. |
 | 57 | [Seed JSON Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-json-check) | Validate a real local JSON array with unique seed names and positive integral quantities. |
 | 58 | [Plot CSV Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-plot-csv-check) | Parse quoted local CSV and validate unique plot records with quantities. |
+| 59 | [Herbarium Export](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-herbarium-export) | Exports actual local record JSON or formula-safe CSV with a Blob download. |
+| 60 | [Stem Reorder](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-reorder) | Real reorder of specimen names with buttons or drag, using actual submitted order. |
+| 61 | [Branch Swap](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-branch-swap) | Two specimen branches trade their actual positions and reverse exactly. |
+| 62 | [Pot Allocation](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pot-allocation) | Move real seed units between two pots without changing the conserved total. |
 
 ## Use in any website
 

@@ -41,3 +41,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Vine Angle | `npm install @brajesh31-dev/bloom-vine-angle` | `<bloom-vine-angle>` |
 | Leaf Contrast | `npm install @brajesh31-dev/bloom-leaf-contrast` | `<bloom-leaf-contrast>` |
 | Flower Focus | `npm install @brajesh31-dev/bloom-flower-focus` | `<bloom-flower-focus>` |
+| Dew Point Input | `npm install @brajesh31-dev/bloom-dew-point-input` | `<bloom-dew-point-input>` |
+| Seed Quantity | `npm install @brajesh31-dev/bloom-seed-quantity` | `<bloom-seed-quantity>` |
+| Stem Gap | `npm install @brajesh31-dev/bloom-stem-gap` | `<bloom-stem-gap>` |
+| Leaf Alignment | `npm install @brajesh31-dev/bloom-leaf-alignment` | `<bloom-leaf-alignment>` |

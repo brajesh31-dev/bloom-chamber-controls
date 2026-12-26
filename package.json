@@ -15,7 +15,10 @@
     "./bloom-seed-sprout-check": "./controls/bloom-seed-sprout-check.js",
     "./bloom-tendril-switch": "./controls/bloom-tendril-switch.js",
     "./bloom-petal-radio": "./controls/bloom-petal-radio.js",
-    "./bloom-mosscap-rating": "./controls/bloom-mosscap-rating.js"
+    "./bloom-mosscap-rating": "./controls/bloom-mosscap-rating.js",
+    "./bloom-vine-stepper": "./controls/bloom-vine-stepper.js",
+    "./bloom-pollen-hold": "./controls/bloom-pollen-hold.js",
+    "./bloom-leaf-split-range": "./controls/bloom-leaf-split-range.js"
   },
   "files": [
     "controls",

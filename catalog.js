@@ -40,7 +40,7 @@ export const ITEMS=[
 {"slug": "bloom-bud-menu", "tag": "bloom-bud-menu", "title": "Bud Menu", "description": "A folding bud discloses real selectable local actions, with Escape to close."},
 {"slug": "bloom-seed-search", "tag": "bloom-seed-search", "title": "Seed Search", "description": "Filters an actual supplied list of seed names, with visible match counts."},
 {"slug": "bloom-petal-page", "tag": "bloom-petal-page", "title": "Petal Page", "description": "Bounded pagination changes the displayed records and the active petal."},
-{"slug": "bloom-root-return", "tag": "bloom-root-return", "version": 2, "title": "Root Return", "description": "Returns a real contained scroll region to its top, with its current offset."},
+{"slug": "bloom-root-return", "tag": "bloom-root-return", "version": 3, "title": "Root Return", "description": "Returns a real contained scroll region to its top, with its current offset."},
 {"slug": "bloom-leaf-filter", "tag": "bloom-leaf-filter", "title": "Leaf Filter", "description": "Filters actual specimen records by native category selection."},
 {"slug": "bloom-germination-timer", "tag": "bloom-germination-timer", "title": "Germination Timer", "description": "A real local countdown grows the shoot, with pause and restart."},
 {"slug": "bloom-stopwatch", "tag": "bloom-stopwatch", "title": "Bloom Stopwatch", "description": "Monotonic elapsed time turns a flower hand and supports pause and reset."},
@@ -49,5 +49,9 @@ export const ITEMS=[
 {"slug": "bloom-watering-interval", "tag": "bloom-watering-interval", "title": "Watering Interval", "description": "Compute a real next calendar date from a supplied date and interval."},
 {"slug": "bloom-growth-stage", "tag": "bloom-growth-stage", "title": "Growth Stage", "description": "Native lifecycle selection reveals actual plant anatomy in either direction."},
 {"slug": "bloom-leaf-compare", "tag": "bloom-leaf-compare", "title": "Leaf Compare", "description": "Native range clips the actual fresh and dried botanical illustrations."},
-{"slug": "bloom-caption", "tag": "bloom-caption", "title": "Bloom Caption", "description": "Edit a real specimen caption with a plain-text preview and length limit."}
+{"slug": "bloom-caption", "tag": "bloom-caption", "title": "Bloom Caption", "description": "Edit a real specimen caption with a plain-text preview and length limit."},
+{"slug": "bloom-root-text-count", "tag": "bloom-root-text-count", "title": "Root Text Count", "description": "Counts actual Unicode code points and whitespace-delimited words in editable text."},
+{"slug": "bloom-seed-name", "tag": "bloom-seed-name", "title": "Seed Name", "description": "Edits and validates a nonblank native form label with a real packet preview."},
+{"slug": "bloom-herbarium-tag", "tag": "bloom-herbarium-tag", "title": "Herbarium Tag", "description": "Adds or removes normalized unique tags with actual submitted JSON."},
+{"slug": "bloom-local-file-petal", "tag": "bloom-local-file-petal", "title": "Local File Petal", "description": "Select or clear a real local file with its name, byte size and native File form value."}
 ];

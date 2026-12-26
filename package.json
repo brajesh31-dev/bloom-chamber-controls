@@ -67,7 +67,11 @@
     "./bloom-leaf-image-intake": "./controls/bloom-leaf-image-intake.js",
     "./bloom-garden-text-import": "./controls/bloom-garden-text-import.js",
     "./bloom-seed-json-check": "./controls/bloom-seed-json-check.js",
-    "./bloom-plot-csv-check": "./controls/bloom-plot-csv-check.js"
+    "./bloom-plot-csv-check": "./controls/bloom-plot-csv-check.js",
+    "./bloom-herbarium-export": "./controls/bloom-herbarium-export.js",
+    "./bloom-stem-reorder": "./controls/bloom-stem-reorder.js",
+    "./bloom-branch-swap": "./controls/bloom-branch-swap.js",
+    "./bloom-pot-allocation": "./controls/bloom-pot-allocation.js"
   },
   "files": [
     "controls",

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-15 of 71 planned controls. This number describes the source catalog, not release status.
+19 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -25,6 +25,10 @@
 | 13 | [Stamen Confirm](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stamen-confirm) | Original flower stamens contract into a checked center on actual local confirmation and reverse on revoke. |
 | 14 | [Thistle Cancel](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-thistle-cancel) | A living thistle bends away on actual cancellation, then returns on restoration. |
 | 15 | [Branch Undo](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-branch-undo) | A branch retracts or extends precisely with actual local stage-history undo and redo. |
+| 16 | [Sap Progress](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-sap-progress) | Sap fills an original stem according to actual supplied progress, with native progress semantics. |
+| 17 | [Pod Counter](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pod-counter) | Real bounded seed count fills individual wells inside a botanical pod. |
+| 18 | [Fern Segments](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-fern-segments) | Native segmented orientation rotates an original fern left, center or right. |
+| 19 | [Water Drop Slider](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-water-drop-slider) | Actual numeric volume preference controls the filled droplet, not a sensor. |
 
 ## Use in any website
 

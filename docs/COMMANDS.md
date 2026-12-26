@@ -37,3 +37,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Petal Opacity | `npm install @brajesh31-dev/bloom-petal-opacity` | `<bloom-petal-opacity>` |
 | Stem Height | `npm install @brajesh31-dev/bloom-stem-height` | `<bloom-stem-height>` |
 | Canopy Spread | `npm install @brajesh31-dev/bloom-canopy-spread` | `<bloom-canopy-spread>` |
+| Root Depth | `npm install @brajesh31-dev/bloom-root-depth` | `<bloom-root-depth>` |
+| Vine Angle | `npm install @brajesh31-dev/bloom-vine-angle` | `<bloom-vine-angle>` |
+| Leaf Contrast | `npm install @brajesh31-dev/bloom-leaf-contrast` | `<bloom-leaf-contrast>` |
+| Flower Focus | `npm install @brajesh31-dev/bloom-flower-focus` | `<bloom-flower-focus>` |

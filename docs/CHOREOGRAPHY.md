@@ -10,3 +10,5 @@ Sap fill follows the supplied progress, counted seeds occupy discrete pod cells,
 The tab flower tracks the active branch, while the real panel is displayed or hidden. Vine breadcrumbs retract to the ancestor and extend on the next step. The bud opens around the actual action list, then folds after selection or Escape. Search reveals only matching seed packets; no dummy search results.
 
 The pagination petal hinges to mark the real page while the specimen cards change. Root Return curls the root as the actual scroll offset increases, then unrolls with return to the top. Category filters show real matching records and their counts.
+
+The germination shoot extends with actual time elapsed, preserves its progress while paused and retracts on restart. Stopwatch flower hand follows elapsed seconds. Daylength ring represents chosen light vs dark hours, while flower scale responds to the fraction. A native date input updates the actual packet inscription, including leap days.

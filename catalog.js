@@ -40,6 +40,10 @@ export const ITEMS=[
 {"slug": "bloom-bud-menu", "tag": "bloom-bud-menu", "title": "Bud Menu", "description": "A folding bud discloses real selectable local actions, with Escape to close."},
 {"slug": "bloom-seed-search", "tag": "bloom-seed-search", "title": "Seed Search", "description": "Filters an actual supplied list of seed names, with visible match counts."},
 {"slug": "bloom-petal-page", "tag": "bloom-petal-page", "title": "Petal Page", "description": "Bounded pagination changes the displayed records and the active petal."},
-{"slug": "bloom-root-return", "tag": "bloom-root-return", "title": "Root Return", "description": "Returns a real contained scroll region to its top, with its current offset."},
-{"slug": "bloom-leaf-filter", "tag": "bloom-leaf-filter", "title": "Leaf Filter", "description": "Filters actual specimen records by native category selection."}
+{"slug": "bloom-root-return", "tag": "bloom-root-return", "version": 2, "title": "Root Return", "description": "Returns a real contained scroll region to its top, with its current offset."},
+{"slug": "bloom-leaf-filter", "tag": "bloom-leaf-filter", "title": "Leaf Filter", "description": "Filters actual specimen records by native category selection."},
+{"slug": "bloom-germination-timer", "tag": "bloom-germination-timer", "title": "Germination Timer", "description": "A real local countdown grows the shoot, with pause and restart."},
+{"slug": "bloom-stopwatch", "tag": "bloom-stopwatch", "title": "Bloom Stopwatch", "description": "Monotonic elapsed time turns a flower hand and supports pause and reset."},
+{"slug": "bloom-daylength-dial", "tag": "bloom-daylength-dial", "title": "Daylength Dial", "description": "Select the real daylight duration and complementary darkness in a 24-hour cycle."},
+{"slug": "bloom-sowing-date", "tag": "bloom-sowing-date", "title": "Sowing Date", "description": "Native calendar input updates a specimen seed label and real weekday."}
 ];

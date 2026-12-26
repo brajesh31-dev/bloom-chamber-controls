@@ -6,13 +6,16 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-3 of 71 planned controls. This number describes the source catalog, not release status.
+6 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
 | 1 | [Clover Toggle](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-clover-toggle) | Four original clover leaflets unfold or fold on an actual native switch. |
 | 2 | [Iris Aperture](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-iris-aperture) | Botanical petals respond to a real percentage input with exact aperture diameter. |
 | 3 | [Seed Sprout Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-sprout-check) | A seed splits, roots extend and leaves emerge on actual native checked state; all reverse. |
+| 4 | [Tendril Switch](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-tendril-switch) | A real local switch coils a living vine around a trellis and reverses into its loose tendril. |
+| 5 | [Petal Radio](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-radio) | Actual native choices unfold one of three original blossoms while the others close. |
+| 6 | [Mosscap Rating](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-mosscap-rating) | Original mushroom caps grow to reflect a real native one-to-five rating. |
 
 ## Use in any website
 

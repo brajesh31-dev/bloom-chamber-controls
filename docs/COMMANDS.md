@@ -25,3 +25,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Stamen Confirm | `npm install @brajesh31-dev/bloom-stamen-confirm` | `<bloom-stamen-confirm>` |
 | Thistle Cancel | `npm install @brajesh31-dev/bloom-thistle-cancel` | `<bloom-thistle-cancel>` |
 | Branch Undo | `npm install @brajesh31-dev/bloom-branch-undo` | `<bloom-branch-undo>` |
+| Sap Progress | `npm install @brajesh31-dev/bloom-sap-progress` | `<bloom-sap-progress>` |
+| Pod Counter | `npm install @brajesh31-dev/bloom-pod-counter` | `<bloom-pod-counter>` |
+| Fern Segments | `npm install @brajesh31-dev/bloom-fern-segments` | `<bloom-fern-segments>` |
+| Water Drop Slider | `npm install @brajesh31-dev/bloom-water-drop-slider` | `<bloom-water-drop-slider>` |

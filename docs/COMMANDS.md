@@ -29,3 +29,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Pod Counter | `npm install @brajesh31-dev/bloom-pod-counter` | `<bloom-pod-counter>` |
 | Fern Segments | `npm install @brajesh31-dev/bloom-fern-segments` | `<bloom-fern-segments>` |
 | Water Drop Slider | `npm install @brajesh31-dev/bloom-water-drop-slider` | `<bloom-water-drop-slider>` |
+| Sunflower Compass | `npm install @brajesh31-dev/bloom-sunflower-compass` | `<bloom-sunflower-compass>` |
+| Leaf Anchor | `npm install @brajesh31-dev/bloom-leaf-anchor` | `<bloom-leaf-anchor>` |
+| Moss Selection | `npm install @brajesh31-dev/bloom-moss-selection` | `<bloom-moss-selection>` |
+| Orchid Choice | `npm install @brajesh31-dev/bloom-orchid-choice` | `<bloom-orchid-choice>` |

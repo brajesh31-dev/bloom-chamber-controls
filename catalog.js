@@ -57,5 +57,9 @@ export const ITEMS=[
 {"slug": "bloom-leaf-image-intake", "tag": "bloom-leaf-image-intake", "title": "Leaf Image Intake", "description": "Decode and preview a bounded local raster file without uploading it."},
 {"slug": "bloom-garden-text-import", "tag": "bloom-garden-text-import", "title": "Garden Text Import", "description": "Read an actual local UTF-8 text file into editable form state."},
 {"slug": "bloom-seed-json-check", "tag": "bloom-seed-json-check", "title": "Seed JSON Check", "description": "Validate a real local JSON array with unique seed names and positive integral quantities."},
-{"slug": "bloom-plot-csv-check", "tag": "bloom-plot-csv-check", "title": "Plot CSV Check", "description": "Parse quoted local CSV and validate unique plot records with quantities."}
+{"slug": "bloom-plot-csv-check", "tag": "bloom-plot-csv-check", "title": "Plot CSV Check", "description": "Parse quoted local CSV and validate unique plot records with quantities."},
+{"slug": "bloom-herbarium-export", "tag": "bloom-herbarium-export", "title": "Herbarium Export", "description": "Exports actual local record JSON or formula-safe CSV with a Blob download."},
+{"slug": "bloom-stem-reorder", "tag": "bloom-stem-reorder", "title": "Stem Reorder", "description": "Real reorder of specimen names with buttons or drag, using actual submitted order."},
+{"slug": "bloom-branch-swap", "tag": "bloom-branch-swap", "title": "Branch Swap", "description": "Two specimen branches trade their actual positions and reverse exactly."},
+{"slug": "bloom-pot-allocation", "tag": "bloom-pot-allocation", "title": "Pot Allocation", "description": "Move real seed units between two pots without changing the conserved total."}
 ];

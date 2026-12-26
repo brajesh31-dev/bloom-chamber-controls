@@ -24,7 +24,11 @@
     "./bloom-seed-bookmark": "./controls/bloom-seed-bookmark.js",
     "./bloom-stamen-confirm": "./controls/bloom-stamen-confirm.js",
     "./bloom-thistle-cancel": "./controls/bloom-thistle-cancel.js",
-    "./bloom-branch-undo": "./controls/bloom-branch-undo.js"
+    "./bloom-branch-undo": "./controls/bloom-branch-undo.js",
+    "./bloom-sap-progress": "./controls/bloom-sap-progress.js",
+    "./bloom-pod-counter": "./controls/bloom-pod-counter.js",
+    "./bloom-fern-segments": "./controls/bloom-fern-segments.js",
+    "./bloom-water-drop-slider": "./controls/bloom-water-drop-slider.js"
   },
   "files": [
     "controls",

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-42 of 71 planned controls. This number describes the source catalog, not release status.
+46 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -52,6 +52,10 @@
 | 40 | [Petal Page](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-page) | Bounded pagination changes the displayed records and the active petal. |
 | 41 | [Root Return](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-return) | Returns a real contained scroll region to its top, with its current offset. |
 | 42 | [Leaf Filter](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-filter) | Filters actual specimen records by native category selection. |
+| 43 | [Germination Timer](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-germination-timer) | A real local countdown grows the shoot, with pause and restart. |
+| 44 | [Bloom Stopwatch](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stopwatch) | Monotonic elapsed time turns a flower hand and supports pause and reset. |
+| 45 | [Daylength Dial](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-daylength-dial) | Select the real daylight duration and complementary darkness in a 24-hour cycle. |
+| 46 | [Sowing Date](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-sowing-date) | Native calendar input updates a specimen seed label and real weekday. |
 
 ## Use in any website
 

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-54 of 71 planned controls. This number describes the source catalog, not release status.
+58 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -64,6 +64,10 @@
 | 52 | [Seed Name](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-name) | Edits and validates a nonblank native form label with a real packet preview. |
 | 53 | [Herbarium Tag](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-herbarium-tag) | Adds or removes normalized unique tags with actual submitted JSON. |
 | 54 | [Local File Petal](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-local-file-petal) | Select or clear a real local file with its name, byte size and native File form value. |
+| 55 | [Leaf Image Intake](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-image-intake) | Decode and preview a bounded local raster file without uploading it. |
+| 56 | [Garden Text Import](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-garden-text-import) | Read an actual local UTF-8 text file into editable form state. |
+| 57 | [Seed JSON Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-json-check) | Validate a real local JSON array with unique seed names and positive integral quantities. |
+| 58 | [Plot CSV Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-plot-csv-check) | Parse quoted local CSV and validate unique plot records with quantities. |
 
 ## Use in any website
 

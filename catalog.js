@@ -62,8 +62,13 @@ export const ITEMS=[
 {"slug": "bloom-stem-reorder", "tag": "bloom-stem-reorder", "title": "Stem Reorder", "description": "Real reorder of specimen names with buttons or drag, using actual submitted order."},
 {"slug": "bloom-branch-swap", "tag": "bloom-branch-swap", "title": "Branch Swap", "description": "Two specimen branches trade their actual positions and reverse exactly."},
 {"slug": "bloom-pot-allocation", "tag": "bloom-pot-allocation", "title": "Pot Allocation", "description": "Move real seed units between two pots without changing the conserved total."},
-{"slug": "bloom-seed-capacity", "tag": "bloom-seed-capacity", "title": "Seed Capacity", "description": "Native seed tray cells enforce a real six-unit capacity with reversible placement."},
+{"slug": "bloom-seed-capacity", "tag": "bloom-seed-capacity", "version": 2, "title": "Seed Capacity", "description": "Native seed tray cells enforce a real six-unit capacity with reversible placement."},
 {"slug": "bloom-new-label", "tag": "bloom-new-label", "title": "New Label", "description": "Draft label changes only become the submitted label when applied."},
 {"slug": "bloom-uproot-confirm", "tag": "bloom-uproot-confirm", "title": "Uproot Confirm", "description": "Explicit reversible confirmation removes a local specimen only after review."},
-{"slug": "bloom-root-restore", "tag": "bloom-root-restore", "title": "Root Restore", "description": "Restore individual archived local records and undo the last restoration."}
+{"slug": "bloom-root-restore", "tag": "bloom-root-restore", "title": "Root Restore", "description": "Restore individual archived local records and undo the last restoration."},
+{"slug": "bloom-record-draft", "tag": "bloom-record-draft", "title": "Record Draft", "description": "Two real draft fields save atomically or discard to the committed record."},
+{"slug": "bloom-seed-sort", "tag": "bloom-seed-sort", "title": "Seed Sort", "description": "Sort actual seed records by name or quantity, preserving ties and original order."},
+{"slug": "bloom-checklist", "tag": "bloom-checklist", "title": "Bloom Checklist", "description": "Native prerequisite-aware checklist retracts dependent steps on uncheck."},
+{"slug": "bloom-review", "tag": "bloom-review", "title": "Review Bloom", "description": "Reviews an actual specimen and quantity snapshot; edits invalidate review."},
+{"slug": "bloom-final", "tag": "bloom-final", "title": "Final Bloom", "description": "Distinct review and confirm stages bloom a real local choice; edits or undo revoke confirmation."}
 ];

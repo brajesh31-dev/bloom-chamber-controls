@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-50 of 71 planned controls. This number describes the source catalog, not release status.
+54 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -60,6 +60,10 @@
 | 48 | [Growth Stage](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-growth-stage) | Native lifecycle selection reveals actual plant anatomy in either direction. |
 | 49 | [Leaf Compare](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-compare) | Native range clips the actual fresh and dried botanical illustrations. |
 | 50 | [Bloom Caption](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-caption) | Edit a real specimen caption with a plain-text preview and length limit. |
+| 51 | [Root Text Count](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-text-count) | Counts actual Unicode code points and whitespace-delimited words in editable text. |
+| 52 | [Seed Name](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-name) | Edits and validates a nonblank native form label with a real packet preview. |
+| 53 | [Herbarium Tag](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-herbarium-tag) | Adds or removes normalized unique tags with actual submitted JSON. |
+| 54 | [Local File Petal](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-local-file-petal) | Select or clear a real local file with its name, byte size and native File form value. |
 
 ## Use in any website
 

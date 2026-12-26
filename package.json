@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/bloom-chamber-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original botanical UI controls with living state-driven motion",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bloom-chamber-controls.git"
+  },
+  "exports": {
+    "./bloom-clover-toggle": "./controls/bloom-clover-toggle.js",
+    "./bloom-iris-aperture": "./controls/bloom-iris-aperture.js",
+    "./bloom-seed-sprout-check": "./controls/bloom-seed-sprout-check.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

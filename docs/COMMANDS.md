@@ -45,3 +45,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Seed Quantity | `npm install @brajesh31-dev/bloom-seed-quantity` | `<bloom-seed-quantity>` |
 | Stem Gap | `npm install @brajesh31-dev/bloom-stem-gap` | `<bloom-stem-gap>` |
 | Leaf Alignment | `npm install @brajesh31-dev/bloom-leaf-alignment` | `<bloom-leaf-alignment>` |
+| Branch Tabs | `npm install @brajesh31-dev/bloom-branch-tabs` | `<bloom-branch-tabs>` |
+| Vine Breadcrumb | `npm install @brajesh31-dev/bloom-vine-breadcrumb` | `<bloom-vine-breadcrumb>` |
+| Bud Menu | `npm install @brajesh31-dev/bloom-bud-menu` | `<bloom-bud-menu>` |
+| Seed Search | `npm install @brajesh31-dev/bloom-seed-search` | `<bloom-seed-search>` |

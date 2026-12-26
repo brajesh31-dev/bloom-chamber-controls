@@ -14,5 +14,9 @@ export const ITEMS=[
 {"slug": "bloom-seed-bookmark", "tag": "bloom-seed-bookmark", "title": "Seed Bookmark", "description": "A real local bookmark state docks the original seed into a paper packet."},
 {"slug": "bloom-stamen-confirm", "tag": "bloom-stamen-confirm", "title": "Stamen Confirm", "description": "Original flower stamens contract into a checked center on actual local confirmation and reverse on revoke."},
 {"slug": "bloom-thistle-cancel", "tag": "bloom-thistle-cancel", "title": "Thistle Cancel", "description": "A living thistle bends away on actual cancellation, then returns on restoration."},
-{"slug": "bloom-branch-undo", "tag": "bloom-branch-undo", "title": "Branch Undo", "description": "A branch retracts or extends precisely with actual local stage-history undo and redo."}
+{"slug": "bloom-branch-undo", "tag": "bloom-branch-undo", "title": "Branch Undo", "description": "A branch retracts or extends precisely with actual local stage-history undo and redo."},
+{"slug": "bloom-sap-progress", "tag": "bloom-sap-progress", "title": "Sap Progress", "description": "Sap fills an original stem according to actual supplied progress, with native progress semantics."},
+{"slug": "bloom-pod-counter", "tag": "bloom-pod-counter", "title": "Pod Counter", "description": "Real bounded seed count fills individual wells inside a botanical pod."},
+{"slug": "bloom-fern-segments", "tag": "bloom-fern-segments", "title": "Fern Segments", "description": "Native segmented orientation rotates an original fern left, center or right."},
+{"slug": "bloom-water-drop-slider", "tag": "bloom-water-drop-slider", "title": "Water Drop Slider", "description": "Actual numeric volume preference controls the filled droplet, not a sensor."}
 ];

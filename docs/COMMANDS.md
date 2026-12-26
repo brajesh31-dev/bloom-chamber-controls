@@ -33,3 +33,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Leaf Anchor | `npm install @brajesh31-dev/bloom-leaf-anchor` | `<bloom-leaf-anchor>` |
 | Moss Selection | `npm install @brajesh31-dev/bloom-moss-selection` | `<bloom-moss-selection>` |
 | Orchid Choice | `npm install @brajesh31-dev/bloom-orchid-choice` | `<bloom-orchid-choice>` |
+| Pollen Color | `npm install @brajesh31-dev/bloom-pollen-color` | `<bloom-pollen-color>` |
+| Petal Opacity | `npm install @brajesh31-dev/bloom-petal-opacity` | `<bloom-petal-opacity>` |
+| Stem Height | `npm install @brajesh31-dev/bloom-stem-height` | `<bloom-stem-height>` |
+| Canopy Spread | `npm install @brajesh31-dev/bloom-canopy-spread` | `<bloom-canopy-spread>` |

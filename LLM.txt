@@ -1,0 +1,1 @@
+Bloom Chamber Controls: 71 planned independent botanical UI controls. Each is a single JavaScript custom element with local native state, original inline art, and no runtime dependencies. Use catalog.js, docs/API.md, docs/INSTALL.md and docs/CHOREOGRAPHY.md.

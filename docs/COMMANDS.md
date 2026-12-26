@@ -64,3 +64,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Seed Name | `npm install @brajesh31-dev/bloom-seed-name` | `<bloom-seed-name>` |
 | Herbarium Tag | `npm install @brajesh31-dev/bloom-herbarium-tag` | `<bloom-herbarium-tag>` |
 | Local File Petal | `npm install @brajesh31-dev/bloom-local-file-petal` | `<bloom-local-file-petal>` |
+| Leaf Image Intake | `npm install @brajesh31-dev/bloom-leaf-image-intake` | `<bloom-leaf-image-intake>` |
+| Garden Text Import | `npm install @brajesh31-dev/bloom-garden-text-import` | `<bloom-garden-text-import>` |
+| Seed JSON Check | `npm install @brajesh31-dev/bloom-seed-json-check` | `<bloom-seed-json-check>` |
+| Plot CSV Check | `npm install @brajesh31-dev/bloom-plot-csv-check` | `<bloom-plot-csv-check>` |

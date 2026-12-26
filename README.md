@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-6 of 71 planned controls. This number describes the source catalog, not release status.
+9 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -16,6 +16,9 @@
 | 4 | [Tendril Switch](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-tendril-switch) | A real local switch coils a living vine around a trellis and reverses into its loose tendril. |
 | 5 | [Petal Radio](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-radio) | Actual native choices unfold one of three original blossoms while the others close. |
 | 6 | [Mosscap Rating](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-mosscap-rating) | Original mushroom caps grow to reflect a real native one-to-five rating. |
+| 7 | [Vine Stepper](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-stepper) | A real bounded step count extends a vine through leaf nodes. |
+| 8 | [Pollen Hold](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pollen-hold) | Pollen grains gather only after a genuine 800 ms hold; release triggers the local action. |
+| 9 | [Leaf Split Range](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-split-range) | Two native range handles constrain real leaf coverage without crossing. |
 
 ## Use in any website
 

@@ -52,3 +52,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Petal Page | `npm install @brajesh31-dev/bloom-petal-page` | `<bloom-petal-page>` |
 | Root Return | `npm install @brajesh31-dev/bloom-root-return` | `<bloom-root-return>` |
 | Leaf Filter | `npm install @brajesh31-dev/bloom-leaf-filter` | `<bloom-leaf-filter>` |
+| Germination Timer | `npm install @brajesh31-dev/bloom-germination-timer` | `<bloom-germination-timer>` |
+| Bloom Stopwatch | `npm install @brajesh31-dev/bloom-stopwatch` | `<bloom-stopwatch>` |
+| Daylength Dial | `npm install @brajesh31-dev/bloom-daylength-dial` | `<bloom-daylength-dial>` |
+| Sowing Date | `npm install @brajesh31-dev/bloom-sowing-date` | `<bloom-sowing-date>` |

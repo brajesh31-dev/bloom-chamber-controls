@@ -22,5 +22,9 @@ export const ITEMS=[
 {"slug": "bloom-sunflower-compass", "tag": "bloom-sunflower-compass", "title": "Sunflower Compass", "description": "Sunflower pointer rotates to actual cardinal directions with native radio selection."},
 {"slug": "bloom-leaf-anchor", "tag": "bloom-leaf-anchor", "title": "Leaf Anchor", "description": "A leaf travels to one of nine real anchor positions."},
 {"slug": "bloom-moss-selection", "tag": "bloom-moss-selection", "title": "Moss Selection", "description": "Distinct moss plots grow with independent actual checkbox selections."},
-{"slug": "bloom-orchid-choice", "tag": "bloom-orchid-choice", "title": "Orchid Choice", "description": "An original orchid changes petal color with genuine native variety selection."}
+{"slug": "bloom-orchid-choice", "tag": "bloom-orchid-choice", "title": "Orchid Choice", "description": "An original orchid changes petal color with genuine native variety selection."},
+{"slug": "bloom-pollen-color", "tag": "bloom-pollen-color", "title": "Pollen Color", "description": "Original magnified pollen grains reflect the exact native hex color value."},
+{"slug": "bloom-petal-opacity", "tag": "bloom-petal-opacity", "title": "Petal Opacity", "description": "Original petals reveal a real checkerboard at the exact selected opacity."},
+{"slug": "bloom-stem-height", "tag": "bloom-stem-height", "title": "Stem Height", "description": "A stem scales to the actual selected local centimeter value."},
+{"slug": "bloom-canopy-spread", "tag": "bloom-canopy-spread", "title": "Canopy Spread", "description": "An original leaf canopy expands to the actual chosen horizontal percentage."}
 ];

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-9 of 71 planned controls. This number describes the source catalog, not release status.
+12 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -19,6 +19,9 @@
 | 7 | [Vine Stepper](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-stepper) | A real bounded step count extends a vine through leaf nodes. |
 | 8 | [Pollen Hold](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pollen-hold) | Pollen grains gather only after a genuine 800 ms hold; release triggers the local action. |
 | 9 | [Leaf Split Range](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-split-range) | Two native range handles constrain real leaf coverage without crossing. |
+| 10 | [Bud Reveal](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-bud-reveal) | A flower bud opens to reveal actual supplied disclosure content, then closes on reversal. |
+| 11 | [Folded Leaf Disclosure](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-folded-leaf-disclosure) | Native details exposes supplied content as a leaf physically unfolds. |
+| 12 | [Seed Bookmark](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-bookmark) | A real local bookmark state docks the original seed into a paper packet. |
 
 ## Use in any website
 

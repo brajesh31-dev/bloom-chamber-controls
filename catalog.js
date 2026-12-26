@@ -45,5 +45,9 @@ export const ITEMS=[
 {"slug": "bloom-germination-timer", "tag": "bloom-germination-timer", "title": "Germination Timer", "description": "A real local countdown grows the shoot, with pause and restart."},
 {"slug": "bloom-stopwatch", "tag": "bloom-stopwatch", "title": "Bloom Stopwatch", "description": "Monotonic elapsed time turns a flower hand and supports pause and reset."},
 {"slug": "bloom-daylength-dial", "tag": "bloom-daylength-dial", "title": "Daylength Dial", "description": "Select the real daylight duration and complementary darkness in a 24-hour cycle."},
-{"slug": "bloom-sowing-date", "tag": "bloom-sowing-date", "title": "Sowing Date", "description": "Native calendar input updates a specimen seed label and real weekday."}
+{"slug": "bloom-sowing-date", "tag": "bloom-sowing-date", "title": "Sowing Date", "description": "Native calendar input updates a specimen seed label and real weekday."},
+{"slug": "bloom-watering-interval", "tag": "bloom-watering-interval", "title": "Watering Interval", "description": "Compute a real next calendar date from a supplied date and interval."},
+{"slug": "bloom-growth-stage", "tag": "bloom-growth-stage", "title": "Growth Stage", "description": "Native lifecycle selection reveals actual plant anatomy in either direction."},
+{"slug": "bloom-leaf-compare", "tag": "bloom-leaf-compare", "title": "Leaf Compare", "description": "Native range clips the actual fresh and dried botanical illustrations."},
+{"slug": "bloom-caption", "tag": "bloom-caption", "title": "Bloom Caption", "description": "Edit a real specimen caption with a plain-text preview and length limit."}
 ];

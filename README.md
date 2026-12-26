@@ -1,2 +1,23 @@
-# bloom-chamber-controls
-71 original botanical UI controls: leaves, petals, roots and seeds move with genuine form state. Single-file web components with zero runtime dependencies.
+# Bloom Chamber Controls
+
+**A control that grows into its state.** Individual, dependency-free botanical web components. Each leaf, flower, root or seed mechanism performs one useful interaction.
+
+- [Live gallery](https://brajesh31-dev.github.io/bloom-chamber-controls/)
+- [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
+
+## Catalog
+3 of 71 planned controls. This number describes the source catalog, not release status.
+
+| No. | Control | Function |
+|---:|---|---|
+| 1 | [Clover Toggle](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-clover-toggle) | Four original clover leaflets unfold or fold on an actual native switch. |
+| 2 | [Iris Aperture](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-iris-aperture) | Botanical petals respond to a real percentage input with exact aperture diameter. |
+| 3 | [Seed Sprout Check](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-sprout-check) | A seed splits, roots extend and leaves emerge on actual native checked state; all reverse. |
+
+## Use in any website
+
+Each control is a single JavaScript file with embedded original visual art and styles. Form-associated controls expose native browser form values, keyboard interaction and reset.
+
+## Development
+
+Run the local source check and the six browser test configurations. Deploy via GitHub Actions, publish archives and GitHub Packages after verification. MIT · Brajesh Kumar.

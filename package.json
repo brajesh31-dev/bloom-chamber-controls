@@ -75,7 +75,12 @@
     "./bloom-seed-capacity": "./controls/bloom-seed-capacity.js",
     "./bloom-new-label": "./controls/bloom-new-label.js",
     "./bloom-uproot-confirm": "./controls/bloom-uproot-confirm.js",
-    "./bloom-root-restore": "./controls/bloom-root-restore.js"
+    "./bloom-root-restore": "./controls/bloom-root-restore.js",
+    "./bloom-record-draft": "./controls/bloom-record-draft.js",
+    "./bloom-seed-sort": "./controls/bloom-seed-sort.js",
+    "./bloom-checklist": "./controls/bloom-checklist.js",
+    "./bloom-review": "./controls/bloom-review.js",
+    "./bloom-final": "./controls/bloom-final.js"
   },
   "files": [
     "controls",

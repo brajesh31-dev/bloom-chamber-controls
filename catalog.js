@@ -11,5 +11,8 @@ export const ITEMS=[
 {"slug": "bloom-leaf-split-range", "tag": "bloom-leaf-split-range", "title": "Leaf Split Range", "description": "Two native range handles constrain real leaf coverage without crossing."},
 {"slug": "bloom-bud-reveal", "tag": "bloom-bud-reveal", "title": "Bud Reveal", "description": "A flower bud opens to reveal actual supplied disclosure content, then closes on reversal."},
 {"slug": "bloom-folded-leaf-disclosure", "tag": "bloom-folded-leaf-disclosure", "title": "Folded Leaf Disclosure", "description": "Native details exposes supplied content as a leaf physically unfolds."},
-{"slug": "bloom-seed-bookmark", "tag": "bloom-seed-bookmark", "title": "Seed Bookmark", "description": "A real local bookmark state docks the original seed into a paper packet."}
+{"slug": "bloom-seed-bookmark", "tag": "bloom-seed-bookmark", "title": "Seed Bookmark", "description": "A real local bookmark state docks the original seed into a paper packet."},
+{"slug": "bloom-stamen-confirm", "tag": "bloom-stamen-confirm", "title": "Stamen Confirm", "description": "Original flower stamens contract into a checked center on actual local confirmation and reverse on revoke."},
+{"slug": "bloom-thistle-cancel", "tag": "bloom-thistle-cancel", "title": "Thistle Cancel", "description": "A living thistle bends away on actual cancellation, then returns on restoration."},
+{"slug": "bloom-branch-undo", "tag": "bloom-branch-undo", "title": "Branch Undo", "description": "A branch retracts or extends precisely with actual local stage-history undo and redo."}
 ];

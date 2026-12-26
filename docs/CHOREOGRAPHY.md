@@ -16,3 +16,5 @@ The germination shoot extends with actual time elapsed, preserves its progress w
 Watering drops represent the selected day interval, and the next date is computed rather than simulated. Select growth stages to expose actual anatomy in order, including reversal to seed. Leaf Compare clips a fresh illustration over its dried counterpart at the exact chosen split. The caption label displays the real edited text, not pre-rendered copy.
 
 Root strands extend as real words are added; exact counts are always shown. The seed stamp turns when the nonblank label becomes valid. Tag chips reflect actual normalized input and disappear on removal. The petals part around the selected local file, and close on clear.
+
+A local decoded image replaces the leaf placeholder only after successful decode; clear restores the placeholder and revokes the URL. The notebook shows actual imported text. A seed quality seal marks real valid JSON; the soil beds fill with valid CSV plot rows, and invalid data does not produce fabricated records.

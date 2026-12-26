@@ -22,3 +22,6 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Bud Reveal | `npm install @brajesh31-dev/bloom-bud-reveal` | `<bloom-bud-reveal>` |
 | Folded Leaf Disclosure | `npm install @brajesh31-dev/bloom-folded-leaf-disclosure` | `<bloom-folded-leaf-disclosure>` |
 | Seed Bookmark | `npm install @brajesh31-dev/bloom-seed-bookmark` | `<bloom-seed-bookmark>` |
+| Stamen Confirm | `npm install @brajesh31-dev/bloom-stamen-confirm` | `<bloom-stamen-confirm>` |
+| Thistle Cancel | `npm install @brajesh31-dev/bloom-thistle-cancel` | `<bloom-thistle-cancel>` |
+| Branch Undo | `npm install @brajesh31-dev/bloom-branch-undo` | `<bloom-branch-undo>` |

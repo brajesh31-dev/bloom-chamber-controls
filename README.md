@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-66 of 71 planned controls. This number describes the source catalog, not release status.
+71 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -76,6 +76,11 @@
 | 64 | [New Label](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-new-label) | Draft label changes only become the submitted label when applied. |
 | 65 | [Uproot Confirm](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-uproot-confirm) | Explicit reversible confirmation removes a local specimen only after review. |
 | 66 | [Root Restore](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-restore) | Restore individual archived local records and undo the last restoration. |
+| 67 | [Record Draft](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-record-draft) | Two real draft fields save atomically or discard to the committed record. |
+| 68 | [Seed Sort](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-sort) | Sort actual seed records by name or quantity, preserving ties and original order. |
+| 69 | [Bloom Checklist](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-checklist) | Native prerequisite-aware checklist retracts dependent steps on uncheck. |
+| 70 | [Review Bloom](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-review) | Reviews an actual specimen and quantity snapshot; edits invalidate review. |
+| 71 | [Final Bloom](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-final) | Distinct review and confirm stages bloom a real local choice; edits or undo revoke confirmation. |
 
 ## Use in any website
 

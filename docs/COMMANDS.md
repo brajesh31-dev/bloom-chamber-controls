@@ -19,3 +19,6 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Vine Stepper | `npm install @brajesh31-dev/bloom-vine-stepper` | `<bloom-vine-stepper>` |
 | Pollen Hold | `npm install @brajesh31-dev/bloom-pollen-hold` | `<bloom-pollen-hold>` |
 | Leaf Split Range | `npm install @brajesh31-dev/bloom-leaf-split-range` | `<bloom-leaf-split-range>` |
+| Bud Reveal | `npm install @brajesh31-dev/bloom-bud-reveal` | `<bloom-bud-reveal>` |
+| Folded Leaf Disclosure | `npm install @brajesh31-dev/bloom-folded-leaf-disclosure` | `<bloom-folded-leaf-disclosure>` |
+| Seed Bookmark | `npm install @brajesh31-dev/bloom-seed-bookmark` | `<bloom-seed-bookmark>` |

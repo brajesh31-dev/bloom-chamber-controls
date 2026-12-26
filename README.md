@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-62 of 71 planned controls. This number describes the source catalog, not release status.
+66 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -72,6 +72,10 @@
 | 60 | [Stem Reorder](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-reorder) | Real reorder of specimen names with buttons or drag, using actual submitted order. |
 | 61 | [Branch Swap](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-branch-swap) | Two specimen branches trade their actual positions and reverse exactly. |
 | 62 | [Pot Allocation](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-pot-allocation) | Move real seed units between two pots without changing the conserved total. |
+| 63 | [Seed Capacity](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-capacity) | Native seed tray cells enforce a real six-unit capacity with reversible placement. |
+| 64 | [New Label](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-new-label) | Draft label changes only become the submitted label when applied. |
+| 65 | [Uproot Confirm](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-uproot-confirm) | Explicit reversible confirmation removes a local specimen only after review. |
+| 66 | [Root Restore](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-restore) | Restore individual archived local records and undo the last restoration. |
 
 ## Use in any website
 

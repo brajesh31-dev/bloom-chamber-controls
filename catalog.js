@@ -26,5 +26,9 @@ export const ITEMS=[
 {"slug": "bloom-pollen-color", "tag": "bloom-pollen-color", "title": "Pollen Color", "description": "Original magnified pollen grains reflect the exact native hex color value."},
 {"slug": "bloom-petal-opacity", "tag": "bloom-petal-opacity", "title": "Petal Opacity", "description": "Original petals reveal a real checkerboard at the exact selected opacity."},
 {"slug": "bloom-stem-height", "tag": "bloom-stem-height", "title": "Stem Height", "description": "A stem scales to the actual selected local centimeter value."},
-{"slug": "bloom-canopy-spread", "tag": "bloom-canopy-spread", "title": "Canopy Spread", "description": "An original leaf canopy expands to the actual chosen horizontal percentage."}
+{"slug": "bloom-canopy-spread", "tag": "bloom-canopy-spread", "title": "Canopy Spread", "description": "An original leaf canopy expands to the actual chosen horizontal percentage."},
+{"slug": "bloom-root-depth", "tag": "bloom-root-depth", "title": "Root Depth", "description": "Original branching roots extend to the actual selected local centimeter value."},
+{"slug": "bloom-vine-angle", "tag": "bloom-vine-angle", "title": "Vine Angle", "description": "A vine hinges in both directions according to a real signed native angle."},
+{"slug": "bloom-leaf-contrast", "tag": "bloom-leaf-contrast", "title": "Leaf Contrast", "description": "Actual selected foreground and background colors compute WCAG relative luminance contrast."},
+{"slug": "bloom-flower-focus", "tag": "bloom-flower-focus", "title": "Flower Focus", "description": "A real native focal-plane choice controls blur across individual original flowers."}
 ];

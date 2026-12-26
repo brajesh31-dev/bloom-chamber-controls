@@ -13,3 +13,6 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Clover Toggle | `npm install @brajesh31-dev/bloom-clover-toggle` | `<bloom-clover-toggle>` |
 | Iris Aperture | `npm install @brajesh31-dev/bloom-iris-aperture` | `<bloom-iris-aperture>` |
 | Seed Sprout Check | `npm install @brajesh31-dev/bloom-seed-sprout-check` | `<bloom-seed-sprout-check>` |
+| Tendril Switch | `npm install @brajesh31-dev/bloom-tendril-switch` | `<bloom-tendril-switch>` |
+| Petal Radio | `npm install @brajesh31-dev/bloom-petal-radio` | `<bloom-petal-radio>` |
+| Mosscap Rating | `npm install @brajesh31-dev/bloom-mosscap-rating` | `<bloom-mosscap-rating>` |

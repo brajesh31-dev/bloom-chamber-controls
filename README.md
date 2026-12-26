@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-31 of 71 planned controls. This number describes the source catalog, not release status.
+35 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -41,6 +41,10 @@
 | 29 | [Vine Angle](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-angle) | A vine hinges in both directions according to a real signed native angle. |
 | 30 | [Leaf Contrast](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-contrast) | Actual selected foreground and background colors compute WCAG relative luminance contrast. |
 | 31 | [Flower Focus](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-flower-focus) | A real native focal-plane choice controls blur across individual original flowers. |
+| 32 | [Dew Point Input](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-dew-point-input) | Real temperature and humidity fields calculate approximate dew point; a leaf droplet responds to the input. |
+| 33 | [Seed Quantity](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-quantity) | An editable bounded quantity fills individual seed tray cells. |
+| 34 | [Stem Gap](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-gap) | Controls the actual CSS pixel gap between three botanical specimens. |
+| 35 | [Leaf Alignment](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-alignment) | Native radio options set actual alignment of a slotted herbarium label. |
 
 ## Use in any website
 

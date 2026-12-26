@@ -63,7 +63,11 @@
     "./bloom-root-text-count": "./controls/bloom-root-text-count.js",
     "./bloom-seed-name": "./controls/bloom-seed-name.js",
     "./bloom-herbarium-tag": "./controls/bloom-herbarium-tag.js",
-    "./bloom-local-file-petal": "./controls/bloom-local-file-petal.js"
+    "./bloom-local-file-petal": "./controls/bloom-local-file-petal.js",
+    "./bloom-leaf-image-intake": "./controls/bloom-leaf-image-intake.js",
+    "./bloom-garden-text-import": "./controls/bloom-garden-text-import.js",
+    "./bloom-seed-json-check": "./controls/bloom-seed-json-check.js",
+    "./bloom-plot-csv-check": "./controls/bloom-plot-csv-check.js"
   },
   "files": [
     "controls",

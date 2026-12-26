@@ -60,3 +60,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Growth Stage | `npm install @brajesh31-dev/bloom-growth-stage` | `<bloom-growth-stage>` |
 | Leaf Compare | `npm install @brajesh31-dev/bloom-leaf-compare` | `<bloom-leaf-compare>` |
 | Bloom Caption | `npm install @brajesh31-dev/bloom-caption` | `<bloom-caption>` |
+| Root Text Count | `npm install @brajesh31-dev/bloom-root-text-count` | `<bloom-root-text-count>` |
+| Seed Name | `npm install @brajesh31-dev/bloom-seed-name` | `<bloom-seed-name>` |
+| Herbarium Tag | `npm install @brajesh31-dev/bloom-herbarium-tag` | `<bloom-herbarium-tag>` |
+| Local File Petal | `npm install @brajesh31-dev/bloom-local-file-petal` | `<bloom-local-file-petal>` |

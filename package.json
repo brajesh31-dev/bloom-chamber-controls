@@ -48,7 +48,10 @@
     "./bloom-branch-tabs": "./controls/bloom-branch-tabs.js",
     "./bloom-vine-breadcrumb": "./controls/bloom-vine-breadcrumb.js",
     "./bloom-bud-menu": "./controls/bloom-bud-menu.js",
-    "./bloom-seed-search": "./controls/bloom-seed-search.js"
+    "./bloom-seed-search": "./controls/bloom-seed-search.js",
+    "./bloom-petal-page": "./controls/bloom-petal-page.js",
+    "./bloom-root-return": "./controls/bloom-root-return.js",
+    "./bloom-leaf-filter": "./controls/bloom-leaf-filter.js"
   },
   "files": [
     "controls",

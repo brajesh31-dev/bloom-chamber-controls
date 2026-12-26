@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-35 of 71 planned controls. This number describes the source catalog, not release status.
+39 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -45,6 +45,10 @@
 | 33 | [Seed Quantity](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-quantity) | An editable bounded quantity fills individual seed tray cells. |
 | 34 | [Stem Gap](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-gap) | Controls the actual CSS pixel gap between three botanical specimens. |
 | 35 | [Leaf Alignment](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-alignment) | Native radio options set actual alignment of a slotted herbarium label. |
+| 36 | [Branch Tabs](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-branch-tabs) | Accessible tabs swap real slotted panels while the branch marker moves. |
+| 37 | [Vine Breadcrumb](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-breadcrumb) | Navigate a local specimen ancestry path; the vine retracts and grows with actual depth. |
+| 38 | [Bud Menu](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-bud-menu) | A folding bud discloses real selectable local actions, with Escape to close. |
+| 39 | [Seed Search](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-search) | Filters an actual supplied list of seed names, with visible match counts. |
 
 ## Use in any website
 

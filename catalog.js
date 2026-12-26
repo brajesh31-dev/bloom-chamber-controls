@@ -2,5 +2,8 @@ export const TARGET=71;
 export const ITEMS=[
 {"slug": "bloom-clover-toggle", "tag": "bloom-clover-toggle", "title": "Clover Toggle", "description": "Four original clover leaflets unfold or fold on an actual native switch."},
 {"slug": "bloom-iris-aperture", "tag": "bloom-iris-aperture", "title": "Iris Aperture", "description": "Botanical petals respond to a real percentage input with exact aperture diameter."},
-{"slug": "bloom-seed-sprout-check", "tag": "bloom-seed-sprout-check", "title": "Seed Sprout Check", "description": "A seed splits, roots extend and leaves emerge on actual native checked state; all reverse."}
+{"slug": "bloom-seed-sprout-check", "tag": "bloom-seed-sprout-check", "title": "Seed Sprout Check", "description": "A seed splits, roots extend and leaves emerge on actual native checked state; all reverse."},
+{"slug": "bloom-tendril-switch", "tag": "bloom-tendril-switch", "title": "Tendril Switch", "description": "A real local switch coils a living vine around a trellis and reverses into its loose tendril."},
+{"slug": "bloom-petal-radio", "tag": "bloom-petal-radio", "title": "Petal Radio", "description": "Actual native choices unfold one of three original blossoms while the others close."},
+{"slug": "bloom-mosscap-rating", "tag": "bloom-mosscap-rating", "title": "Mosscap Rating", "description": "Original mushroom caps grow to reflect a real native one-to-five rating."}
 ];

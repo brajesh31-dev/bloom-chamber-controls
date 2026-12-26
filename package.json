@@ -71,7 +71,11 @@
     "./bloom-herbarium-export": "./controls/bloom-herbarium-export.js",
     "./bloom-stem-reorder": "./controls/bloom-stem-reorder.js",
     "./bloom-branch-swap": "./controls/bloom-branch-swap.js",
-    "./bloom-pot-allocation": "./controls/bloom-pot-allocation.js"
+    "./bloom-pot-allocation": "./controls/bloom-pot-allocation.js",
+    "./bloom-seed-capacity": "./controls/bloom-seed-capacity.js",
+    "./bloom-new-label": "./controls/bloom-new-label.js",
+    "./bloom-uproot-confirm": "./controls/bloom-uproot-confirm.js",
+    "./bloom-root-restore": "./controls/bloom-root-restore.js"
   },
   "files": [
     "controls",

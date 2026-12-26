@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-12 of 71 planned controls. This number describes the source catalog, not release status.
+15 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -22,6 +22,9 @@
 | 10 | [Bud Reveal](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-bud-reveal) | A flower bud opens to reveal actual supplied disclosure content, then closes on reversal. |
 | 11 | [Folded Leaf Disclosure](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-folded-leaf-disclosure) | Native details exposes supplied content as a leaf physically unfolds. |
 | 12 | [Seed Bookmark](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-bookmark) | A real local bookmark state docks the original seed into a paper packet. |
+| 13 | [Stamen Confirm](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stamen-confirm) | Original flower stamens contract into a checked center on actual local confirmation and reverse on revoke. |
+| 14 | [Thistle Cancel](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-thistle-cancel) | A living thistle bends away on actual cancellation, then returns on restoration. |
+| 15 | [Branch Undo](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-branch-undo) | A branch retracts or extends precisely with actual local stage-history undo and redo. |
 
 ## Use in any website
 

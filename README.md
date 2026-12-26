@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-39 of 71 planned controls. This number describes the source catalog, not release status.
+42 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -49,6 +49,9 @@
 | 37 | [Vine Breadcrumb](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-breadcrumb) | Navigate a local specimen ancestry path; the vine retracts and grows with actual depth. |
 | 38 | [Bud Menu](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-bud-menu) | A folding bud discloses real selectable local actions, with Escape to close. |
 | 39 | [Seed Search](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-seed-search) | Filters an actual supplied list of seed names, with visible match counts. |
+| 40 | [Petal Page](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-page) | Bounded pagination changes the displayed records and the active petal. |
+| 41 | [Root Return](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-return) | Returns a real contained scroll region to its top, with its current offset. |
+| 42 | [Leaf Filter](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-filter) | Filters actual specimen records by native category selection. |
 
 ## Use in any website
 

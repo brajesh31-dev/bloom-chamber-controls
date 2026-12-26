@@ -51,7 +51,11 @@
     "./bloom-seed-search": "./controls/bloom-seed-search.js",
     "./bloom-petal-page": "./controls/bloom-petal-page.js",
     "./bloom-root-return": "./controls/bloom-root-return.js",
-    "./bloom-leaf-filter": "./controls/bloom-leaf-filter.js"
+    "./bloom-leaf-filter": "./controls/bloom-leaf-filter.js",
+    "./bloom-germination-timer": "./controls/bloom-germination-timer.js",
+    "./bloom-stopwatch": "./controls/bloom-stopwatch.js",
+    "./bloom-daylength-dial": "./controls/bloom-daylength-dial.js",
+    "./bloom-sowing-date": "./controls/bloom-sowing-date.js"
   },
   "files": [
     "controls",

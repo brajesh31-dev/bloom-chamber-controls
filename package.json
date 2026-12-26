@@ -44,7 +44,11 @@
     "./bloom-dew-point-input": "./controls/bloom-dew-point-input.js",
     "./bloom-seed-quantity": "./controls/bloom-seed-quantity.js",
     "./bloom-stem-gap": "./controls/bloom-stem-gap.js",
-    "./bloom-leaf-alignment": "./controls/bloom-leaf-alignment.js"
+    "./bloom-leaf-alignment": "./controls/bloom-leaf-alignment.js",
+    "./bloom-branch-tabs": "./controls/bloom-branch-tabs.js",
+    "./bloom-vine-breadcrumb": "./controls/bloom-vine-breadcrumb.js",
+    "./bloom-bud-menu": "./controls/bloom-bud-menu.js",
+    "./bloom-seed-search": "./controls/bloom-seed-search.js"
   },
   "files": [
     "controls",

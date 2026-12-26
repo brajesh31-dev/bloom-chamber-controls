@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-27 of 71 planned controls. This number describes the source catalog, not release status.
+31 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -37,6 +37,10 @@
 | 25 | [Petal Opacity](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-petal-opacity) | Original petals reveal a real checkerboard at the exact selected opacity. |
 | 26 | [Stem Height](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stem-height) | A stem scales to the actual selected local centimeter value. |
 | 27 | [Canopy Spread](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-canopy-spread) | An original leaf canopy expands to the actual chosen horizontal percentage. |
+| 28 | [Root Depth](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-root-depth) | Original branching roots extend to the actual selected local centimeter value. |
+| 29 | [Vine Angle](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-vine-angle) | A vine hinges in both directions according to a real signed native angle. |
+| 30 | [Leaf Contrast](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-contrast) | Actual selected foreground and background colors compute WCAG relative luminance contrast. |
+| 31 | [Flower Focus](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-flower-focus) | A real native focal-plane choice controls blur across individual original flowers. |
 
 ## Use in any website
 

@@ -72,3 +72,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Stem Reorder | `npm install @brajesh31-dev/bloom-stem-reorder` | `<bloom-stem-reorder>` |
 | Branch Swap | `npm install @brajesh31-dev/bloom-branch-swap` | `<bloom-branch-swap>` |
 | Pot Allocation | `npm install @brajesh31-dev/bloom-pot-allocation` | `<bloom-pot-allocation>` |
+| Seed Capacity | `npm install @brajesh31-dev/bloom-seed-capacity` | `<bloom-seed-capacity>` |
+| New Label | `npm install @brajesh31-dev/bloom-new-label` | `<bloom-new-label>` |
+| Uproot Confirm | `npm install @brajesh31-dev/bloom-uproot-confirm` | `<bloom-uproot-confirm>` |
+| Root Restore | `npm install @brajesh31-dev/bloom-root-restore` | `<bloom-root-restore>` |

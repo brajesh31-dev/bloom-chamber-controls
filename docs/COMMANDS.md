@@ -49,3 +49,6 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Vine Breadcrumb | `npm install @brajesh31-dev/bloom-vine-breadcrumb` | `<bloom-vine-breadcrumb>` |
 | Bud Menu | `npm install @brajesh31-dev/bloom-bud-menu` | `<bloom-bud-menu>` |
 | Seed Search | `npm install @brajesh31-dev/bloom-seed-search` | `<bloom-seed-search>` |
+| Petal Page | `npm install @brajesh31-dev/bloom-petal-page` | `<bloom-petal-page>` |
+| Root Return | `npm install @brajesh31-dev/bloom-root-return` | `<bloom-root-return>` |
+| Leaf Filter | `npm install @brajesh31-dev/bloom-leaf-filter` | `<bloom-leaf-filter>` |

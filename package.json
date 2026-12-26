@@ -59,7 +59,11 @@
     "./bloom-watering-interval": "./controls/bloom-watering-interval.js",
     "./bloom-growth-stage": "./controls/bloom-growth-stage.js",
     "./bloom-leaf-compare": "./controls/bloom-leaf-compare.js",
-    "./bloom-caption": "./controls/bloom-caption.js"
+    "./bloom-caption": "./controls/bloom-caption.js",
+    "./bloom-root-text-count": "./controls/bloom-root-text-count.js",
+    "./bloom-seed-name": "./controls/bloom-seed-name.js",
+    "./bloom-herbarium-tag": "./controls/bloom-herbarium-tag.js",
+    "./bloom-local-file-petal": "./controls/bloom-local-file-petal.js"
   },
   "files": [
     "controls",

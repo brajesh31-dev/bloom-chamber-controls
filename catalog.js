@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "bloom-mosscap-rating", "tag": "bloom-mosscap-rating", "title": "Mosscap Rating", "description": "Original mushroom caps grow to reflect a real native one-to-five rating."},
 {"slug": "bloom-vine-stepper", "tag": "bloom-vine-stepper", "title": "Vine Stepper", "description": "A real bounded step count extends a vine through leaf nodes."},
 {"slug": "bloom-pollen-hold", "tag": "bloom-pollen-hold", "title": "Pollen Hold", "description": "Pollen grains gather only after a genuine 800 ms hold; release triggers the local action."},
-{"slug": "bloom-leaf-split-range", "tag": "bloom-leaf-split-range", "title": "Leaf Split Range", "description": "Two native range handles constrain real leaf coverage without crossing."}
+{"slug": "bloom-leaf-split-range", "tag": "bloom-leaf-split-range", "title": "Leaf Split Range", "description": "Two native range handles constrain real leaf coverage without crossing."},
+{"slug": "bloom-bud-reveal", "tag": "bloom-bud-reveal", "title": "Bud Reveal", "description": "A flower bud opens to reveal actual supplied disclosure content, then closes on reversal."},
+{"slug": "bloom-folded-leaf-disclosure", "tag": "bloom-folded-leaf-disclosure", "title": "Folded Leaf Disclosure", "description": "Native details exposes supplied content as a leaf physically unfolds."},
+{"slug": "bloom-seed-bookmark", "tag": "bloom-seed-bookmark", "title": "Seed Bookmark", "description": "A real local bookmark state docks the original seed into a paper packet."}
 ];

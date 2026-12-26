@@ -36,7 +36,11 @@
     "./bloom-pollen-color": "./controls/bloom-pollen-color.js",
     "./bloom-petal-opacity": "./controls/bloom-petal-opacity.js",
     "./bloom-stem-height": "./controls/bloom-stem-height.js",
-    "./bloom-canopy-spread": "./controls/bloom-canopy-spread.js"
+    "./bloom-canopy-spread": "./controls/bloom-canopy-spread.js",
+    "./bloom-root-depth": "./controls/bloom-root-depth.js",
+    "./bloom-vine-angle": "./controls/bloom-vine-angle.js",
+    "./bloom-leaf-contrast": "./controls/bloom-leaf-contrast.js",
+    "./bloom-flower-focus": "./controls/bloom-flower-focus.js"
   },
   "files": [
     "controls",

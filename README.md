@@ -3,10 +3,20 @@
 **A control that grows into its state.** Individual, dependency-free botanical web components. Each leaf, flower, root or seed mechanism performs one useful interaction.
 
 - [Live gallery](https://brajesh31-dev.github.io/bloom-chamber-controls/)
+- [Release process](docs/RELEASE.md) · [All 71 installation commands](docs/COMMANDS.md) · [Architecture](docs/ARCHITECTURE.md)
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-71 of 71 planned controls. This number describes the source catalog, not release status.
+71 independently reusable controls in the complete source catalog. Release and deployment status are verified separately.
+
+| Interaction family | Examples | Real behavior |
+|---|---|---|
+| Switches and choices | Clover Toggle, Petal Radio, Seed Capacity | Native state; bounds and capacity |
+| Values and geometry | Iris Aperture, Leaf Split Range, Stem Gap | Exact numeric state drives original artwork |
+| Navigation and time | Branch Tabs, Root Return, Germination Timer | Actual content, scrolling and monotonic time |
+| Local data | Leaf Image Intake, Plot CSV Check, Herbarium Export | Files stay local; validated data and actual downloads |
+| Commit/reverse | Record Draft, Uproot Confirm, Final Bloom | Explicit state changes, undo and reset |
+
 
 | No. | Control | Function |
 |---:|---|---|
@@ -85,6 +95,32 @@
 ## Use in any website
 
 Each control is a single JavaScript file with embedded original visual art and styles. Form-associated controls expose native browser form values, keyboard interaction and reset.
+
+### Direct source (no bundler)
+
+```html
+<script type="module" src="./bloom-clover-toggle.js"></script>
+<form>
+  <bloom-clover-toggle name="enabled"></bloom-clover-toggle>
+  <button type="reset">Reset</button>
+</form>
+```
+
+### Individual and umbrella packages
+
+Use GitHub Packages with the configured scoped registry. Once the registry release is verified, install just one control or the whole kit:
+
+```sh
+npm install @brajesh31-dev/bloom-clover-toggle
+npm install @brajesh31-dev/bloom-chamber-controls
+```
+
+```js
+import '@brajesh31-dev/bloom-clover-toggle';
+// Or import '@brajesh31-dev/bloom-chamber-controls/bloom-clover-toggle';
+```
+
+See the [complete command table](docs/COMMANDS.md) and [installation guide](docs/INSTALL.md). Public npmjs is not enabled by this release.
 
 ## Development
 

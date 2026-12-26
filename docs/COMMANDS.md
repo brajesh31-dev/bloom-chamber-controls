@@ -56,3 +56,7 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | Bloom Stopwatch | `npm install @brajesh31-dev/bloom-stopwatch` | `<bloom-stopwatch>` |
 | Daylength Dial | `npm install @brajesh31-dev/bloom-daylength-dial` | `<bloom-daylength-dial>` |
 | Sowing Date | `npm install @brajesh31-dev/bloom-sowing-date` | `<bloom-sowing-date>` |
+| Watering Interval | `npm install @brajesh31-dev/bloom-watering-interval` | `<bloom-watering-interval>` |
+| Growth Stage | `npm install @brajesh31-dev/bloom-growth-stage` | `<bloom-growth-stage>` |
+| Leaf Compare | `npm install @brajesh31-dev/bloom-leaf-compare` | `<bloom-leaf-compare>` |
+| Bloom Caption | `npm install @brajesh31-dev/bloom-caption` | `<bloom-caption>` |

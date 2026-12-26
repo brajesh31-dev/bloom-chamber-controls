@@ -32,7 +32,11 @@
     "./bloom-sunflower-compass": "./controls/bloom-sunflower-compass.js",
     "./bloom-leaf-anchor": "./controls/bloom-leaf-anchor.js",
     "./bloom-moss-selection": "./controls/bloom-moss-selection.js",
-    "./bloom-orchid-choice": "./controls/bloom-orchid-choice.js"
+    "./bloom-orchid-choice": "./controls/bloom-orchid-choice.js",
+    "./bloom-pollen-color": "./controls/bloom-pollen-color.js",
+    "./bloom-petal-opacity": "./controls/bloom-petal-opacity.js",
+    "./bloom-stem-height": "./controls/bloom-stem-height.js",
+    "./bloom-canopy-spread": "./controls/bloom-canopy-spread.js"
   },
   "files": [
     "controls",

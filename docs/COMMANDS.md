@@ -76,3 +76,8 @@ Umbrella: `npm install @brajesh31-dev/bloom-chamber-controls`.
 | New Label | `npm install @brajesh31-dev/bloom-new-label` | `<bloom-new-label>` |
 | Uproot Confirm | `npm install @brajesh31-dev/bloom-uproot-confirm` | `<bloom-uproot-confirm>` |
 | Root Restore | `npm install @brajesh31-dev/bloom-root-restore` | `<bloom-root-restore>` |
+| Record Draft | `npm install @brajesh31-dev/bloom-record-draft` | `<bloom-record-draft>` |
+| Seed Sort | `npm install @brajesh31-dev/bloom-seed-sort` | `<bloom-seed-sort>` |
+| Bloom Checklist | `npm install @brajesh31-dev/bloom-checklist` | `<bloom-checklist>` |
+| Review Bloom | `npm install @brajesh31-dev/bloom-review` | `<bloom-review>` |
+| Final Bloom | `npm install @brajesh31-dev/bloom-final` | `<bloom-final>` |

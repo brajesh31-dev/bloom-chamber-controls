@@ -18,5 +18,9 @@ export const ITEMS=[
 {"slug": "bloom-sap-progress", "tag": "bloom-sap-progress", "title": "Sap Progress", "description": "Sap fills an original stem according to actual supplied progress, with native progress semantics."},
 {"slug": "bloom-pod-counter", "tag": "bloom-pod-counter", "title": "Pod Counter", "description": "Real bounded seed count fills individual wells inside a botanical pod."},
 {"slug": "bloom-fern-segments", "tag": "bloom-fern-segments", "title": "Fern Segments", "description": "Native segmented orientation rotates an original fern left, center or right."},
-{"slug": "bloom-water-drop-slider", "tag": "bloom-water-drop-slider", "title": "Water Drop Slider", "description": "Actual numeric volume preference controls the filled droplet, not a sensor."}
+{"slug": "bloom-water-drop-slider", "tag": "bloom-water-drop-slider", "title": "Water Drop Slider", "description": "Actual numeric volume preference controls the filled droplet, not a sensor."},
+{"slug": "bloom-sunflower-compass", "tag": "bloom-sunflower-compass", "title": "Sunflower Compass", "description": "Sunflower pointer rotates to actual cardinal directions with native radio selection."},
+{"slug": "bloom-leaf-anchor", "tag": "bloom-leaf-anchor", "title": "Leaf Anchor", "description": "A leaf travels to one of nine real anchor positions."},
+{"slug": "bloom-moss-selection", "tag": "bloom-moss-selection", "title": "Moss Selection", "description": "Distinct moss plots grow with independent actual checkbox selections."},
+{"slug": "bloom-orchid-choice", "tag": "bloom-orchid-choice", "title": "Orchid Choice", "description": "An original orchid changes petal color with genuine native variety selection."}
 ];

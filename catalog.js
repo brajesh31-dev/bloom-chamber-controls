@@ -5,5 +5,8 @@ export const ITEMS=[
 {"slug": "bloom-seed-sprout-check", "tag": "bloom-seed-sprout-check", "title": "Seed Sprout Check", "description": "A seed splits, roots extend and leaves emerge on actual native checked state; all reverse."},
 {"slug": "bloom-tendril-switch", "tag": "bloom-tendril-switch", "title": "Tendril Switch", "description": "A real local switch coils a living vine around a trellis and reverses into its loose tendril."},
 {"slug": "bloom-petal-radio", "tag": "bloom-petal-radio", "title": "Petal Radio", "description": "Actual native choices unfold one of three original blossoms while the others close."},
-{"slug": "bloom-mosscap-rating", "tag": "bloom-mosscap-rating", "title": "Mosscap Rating", "description": "Original mushroom caps grow to reflect a real native one-to-five rating."}
+{"slug": "bloom-mosscap-rating", "tag": "bloom-mosscap-rating", "title": "Mosscap Rating", "description": "Original mushroom caps grow to reflect a real native one-to-five rating."},
+{"slug": "bloom-vine-stepper", "tag": "bloom-vine-stepper", "title": "Vine Stepper", "description": "A real bounded step count extends a vine through leaf nodes."},
+{"slug": "bloom-pollen-hold", "tag": "bloom-pollen-hold", "title": "Pollen Hold", "description": "Pollen grains gather only after a genuine 800 ms hold; release triggers the local action."},
+{"slug": "bloom-leaf-split-range", "tag": "bloom-leaf-split-range", "title": "Leaf Split Range", "description": "Two native range handles constrain real leaf coverage without crossing."}
 ];

@@ -6,7 +6,7 @@
 - [Roadmap](docs/ROADMAP.md) · [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Motion](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-46 of 71 planned controls. This number describes the source catalog, not release status.
+50 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -56,6 +56,10 @@
 | 44 | [Bloom Stopwatch](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-stopwatch) | Monotonic elapsed time turns a flower hand and supports pause and reset. |
 | 45 | [Daylength Dial](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-daylength-dial) | Select the real daylight duration and complementary darkness in a 24-hour cycle. |
 | 46 | [Sowing Date](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-sowing-date) | Native calendar input updates a specimen seed label and real weekday. |
+| 47 | [Watering Interval](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-watering-interval) | Compute a real next calendar date from a supplied date and interval. |
+| 48 | [Growth Stage](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-growth-stage) | Native lifecycle selection reveals actual plant anatomy in either direction. |
+| 49 | [Leaf Compare](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-leaf-compare) | Native range clips the actual fresh and dried botanical illustrations. |
+| 50 | [Bloom Caption](https://brajesh31-dev.github.io/bloom-chamber-controls/demo.html?control=bloom-caption) | Edit a real specimen caption with a plain-text preview and length limit. |
 
 ## Use in any website
 
